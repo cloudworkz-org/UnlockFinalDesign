@@ -7,6 +7,17 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="/_assets/unlock-page.css">
+<style>
+.ux-video{position:relative;aspect-ratio:16/9;border:1px solid var(--line);background:var(--card)}
+.ux-video video{display:block;width:100%;height:100%;object-fit:contain;background:var(--card)}
+.ux-play{position:absolute;left:50%;top:66%;width:84px;height:84px;margin:-42px 0 0 -42px;padding:0;border:0;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--u-green);color:var(--u-on-green);cursor:pointer;box-shadow:0 8px 28px -4px rgba(0,187,119,.55);transition:transform .25s var(--u-ease),box-shadow .25s var(--u-ease)}
+.ux-play:hover{transform:scale(1.06);box-shadow:0 10px 34px -4px rgba(0,187,119,.7)}
+.ux-play:focus-visible{outline:2px solid var(--h);outline-offset:4px}
+.ux-play[hidden]{display:none}
+.ux-play svg{width:28px;height:28px;margin-left:5px;fill:currentColor}
+@media (max-width:600px){.ux-play{top:70%;width:56px;height:56px;margin:-28px 0 0 -28px}.ux-play svg{width:20px;height:20px;margin-left:3px}}
+@media print{.ux-play{display:none}}
+</style>
 </head>
 <body data-status="draft">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ulogo" viewBox="0 0 1968 502"><path d="M186.058 376.199C186.058 408.759 169.987 423.926 135.449 423.926C100.91 423.926 84.8396 408.759 84.8396 376.199V6.84961H0V378.288C0 455.664 50.6433 501.85 135.483 501.85C220.322 501.85 271 455.698 271 378.356V6.84961H186.092V376.199H186.058Z"/><path d="M542.16 219.372C542.16 255.112 542.81 284.245 543.735 307.558C536.1 286.915 526.583 261.822 514.977 232.21L426.034 6.84966H339.625V494.815H423.741V279.486C423.741 245.287 422.885 216.394 421.687 192.772C429.8 214.271 439.592 239.707 450.958 268.086L539.935 494.747H625.625V6.81543H542.194V219.372H542.16Z"/><path d="M782.589 6.91797H697.852V494.918H915.852V418.493H782.589V6.91797Z"/><path d="M1426.68 0C1342.38 0 1292.04 46.1719 1292.04 123.548V378.452C1292.04 455.828 1342.38 502 1426.68 502C1510.98 502 1562.04 455.828 1562.04 378.452V327.417H1477.95V376.363C1477.95 408.046 1461.18 423.46 1426.75 423.46C1392.32 423.46 1376.2 408.492 1376.2 376.363V125.637C1376.2 93.0632 1392.25 77.8895 1426.75 77.8895C1461.25 77.8895 1477.95 93.0632 1477.95 125.637V175.988H1562.04V123.548C1562.04 46.1719 1511.45 0 1426.68 0Z"/><path d="M1795.51 243.626L1902.99 6.84961H1810.68L1706.17 244.927L1814.1 494.85H1909.17L1795.51 243.626Z"/><path d="M1703.51 6.84961H1618.51V494.85H1703.51V6.84961Z"/><path d="M1198.18 250.966V123.548C1198.18 46.1719 1147.57 0 1062.84 0C978.12 0 928.23 46.1719 928.23 123.548V251H970.284V378.452C970.284 455.828 1020.62 502 1104.9 502C1189.18 502 1240.23 455.828 1240.23 378.452V250.966H1198.18ZM1104.97 423.46C1070.95 423.46 1054.43 408.081 1054.43 376.431V251H1012.37V125.637C1012.37 93.0632 1028.42 77.8895 1062.91 77.8895C1097.4 77.8895 1114.1 93.0632 1114.1 125.637V250.966H1156.12V259.015H1156.16V376.431C1156.16 408.081 1139.39 423.46 1104.97 423.46Z"/></symbol></svg>
@@ -47,7 +58,7 @@
       <p style="margin-top:28px;max-width:66ch">We will spend longer on what matters most to you. If you have brought a challenge (see below), we will cover it at the end. If you would also like to know more about the company behind Unlock, we can offer a company call (45 minutes). There is no obligation.</p>
     </div>
   </section>
-<section class="block alt" id="video"><div class="wrap"><p class="eyebrow"><span class="sq"></span>EIS and SEIS explained</p><video controls playsinline preload="metadata" src="f/Unlock-EIS-SEIS-explainer.mp4" style="display:block;width:100%;max-width:960px"></video></div></section>
+<section class="block alt" id="video"><div class="wrap"><p class="eyebrow"><span class="sq"></span>EIS and SEIS explained</p><div class="ux-video" data-label="Play: EIS and SEIS explained"><video controls playsinline preload="none" poster="f/Unlock-EIS-SEIS-explainer.jpg" src="f/Unlock-EIS-SEIS-explainer.mp4"></video></div></div></section>
 <section class="block" id="bring">
     <div class="wrap">
       <div class="panel green avoid-break">
@@ -96,5 +107,6 @@
     try{navigator.clipboard.writeText(t).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy"},1800)},sel)}catch(e){sel()}});
 })();
 </script>
+<script>(function(){document.querySelectorAll(".ux-video").forEach(function(box){var v=box.querySelector("video");if(!v)return;var b=document.createElement("button");b.type="button";b.className="ux-play";b.setAttribute("aria-label",box.getAttribute("data-label")||"Play");b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>';v.removeAttribute("controls");box.appendChild(b);function playing(){v.controls=true;b.hidden=true}function idle(){v.controls=false;b.hidden=false}b.addEventListener("click",function(){playing();v.focus({preventScroll:true});var p=v.play();if(p&&p.catch)p.catch(idle)});v.addEventListener("play",playing);v.addEventListener("ended",function(){idle();v.load()})})})();</script>
 </body>
 </html>
