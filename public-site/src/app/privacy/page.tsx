@@ -14,11 +14,11 @@ export default function PrivacyPage() {
     <LegalPage
       eyebrow="Privacy"
       title="Privacy notice"
-      updated="10 November 2026"
+      updated="16 December 2026"
       intro={
         <>
-          This notice explains how Unlock Services Limited uses personal information when you visit unlockdd.com, book
-          a call with us or email us. It covers this website only. How the Unlock platform uses your information once
+          This notice explains how Unlock Services Limited uses personal information when you visit unlockdd.com, open
+          a page we made for you, book a call with us or email us. It covers this website only. How the Unlock platform uses your information once
           you subscribe is explained separately, before you sign up. <Tbc>platform privacy notice</Tbc>
         </>
       }
@@ -64,6 +64,21 @@ export default function PrivacyPage() {
         If you email us, we receive your email address, your message and anything you send with it. We use them to
         reply.
         <Basis>our legitimate interest in responding to you.</Basis>
+      </p>
+      <h3>A page made for you</h3>
+      <p>
+        If we send you a link to a page of your own, the page holds your name, your firm and what we wrote for you.
+        When it is opened we record the date and time, how long it is in view, which links and files are opened, and
+        whether a video is started and watched to the end. Nothing is recorded in the first few seconds. We know that
+        it was your page, but not who opened it or on what device: these records hold no IP address and nothing about
+        the browser, and the page sets no cookies. We use them to see what is useful to you before we next speak.
+        <Basis>
+          our legitimate interest in following up with the people we are speaking to. <Tbc>to confirm</Tbc>
+        </Basis>
+      </p>
+      <p>
+        Anyone who has the link can open the page, so please don’t pass it on. If you would like the page taken down,
+        or its records deleted, email us and we will do it.
       </p>
       <h3>The investor area</h3>
       <p>
@@ -119,6 +134,11 @@ export default function PrivacyPage() {
       <h2>How long we keep it</h2>
       <ul>
         <li>The investor-area cookie expires after 30 days.</li>
+        <li>
+          A page made for you stays until we take it down. What we record when it is opened is deleted after 90 days.
+          When we delete the page, its records are deleted with it, and they are gone from our database provider’s
+          backups within 30 days.
+        </li>
         <li>
           Booking details and emails: <Tbc>how long</Tbc>
         </li>
